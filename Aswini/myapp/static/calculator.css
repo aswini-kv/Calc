@@ -1,0 +1,55 @@
+.calculator
+{
+text-align: center; 
+}
+h1, h2
+{
+    color: white;
+    font-family: Coromant Garamond, serif;
+}
+
+body
+{
+    background: linear-gradient(45deg,rgb(150, 94, 181), black ,rgb(150, 94, 181), black, rgb(150, 94, 181));
+    display: flex;
+    justify-content: center;    
+    align-items: center;
+    min-height: 100vh;  
+    margin: 0;
+}
+
+
+.container
+{   
+    border: 3px solid black;
+    width: 16em;            
+    margin: 0 auto;   
+    padding: 10px;
+    background: linear-gradient(45deg, blue, pink, lavender);
+    border-radius: 10px;
+    align-items: center;
+    justify-content: center;
+}
+button
+{
+    border-radius: 50%;
+    background-color: lightgray;
+    border: none;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+}
+.parent
+{
+    display: flex;
+    flex-wrap: wrap;               
+    justify-content: space-between;
+    row-gap: 10px;               
+}
+.child
+{
+    flex: 0 0 25%;                
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
